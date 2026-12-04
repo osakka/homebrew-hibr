@@ -5,9 +5,9 @@
 class Hibr < Formula
   desc "Small, fast bash-flavoured shell with nested maps, JSON, and native networking"
   homepage "https://github.com/osakka/hibr"
-  url "https://github.com/osakka/hibr/archive/refs/tags/v0.99.570.tar.gz"
-  version "0.99.570"
-  sha256 "45120785268e6c16036535c6581275c0bb354bf0fe747880c7ba8063463c84af"
+  url "https://github.com/osakka/hibr/archive/refs/tags/v0.99.571.tar.gz"
+  version "0.99.571"
+  sha256 "31d31e9e202fd3d4a719d1dc9a70adf17ff05c0d251353f9f957e2d3ac4273bd"
   license "LGPL-3.0-or-later"
   head "https://github.com/osakka/hibr.git", branch: "main"
 
