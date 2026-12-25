@@ -1,13 +1,13 @@
-# The copy to edit. tools/homebrew-sync.sh takes this file out of each
-# release's tarball, fills in the three lines below for that release, and
+# The copy to edit. The packager (hibr-distributor) takes this file out of
+# each release, fills in the three lines below for that release, and
 # pushes it to osakka/homebrew-hibr, so what they say here is only the
 # release it was last brought up to date with.
 class Hibr < Formula
   desc "Small, fast bash-flavoured shell with nested maps, JSON, and native networking"
   homepage "https://github.com/osakka/hibr"
-  url "https://github.com/osakka/hibr/archive/refs/tags/v0.99.622.tar.gz"
-  version "0.99.622"
-  sha256 "550cc63263db53ac4878ded240111970671b41efbef66321105208de50056a1b"
+  url "https://github.com/osakka/hibr/archive/refs/tags/v0.99.623.tar.gz"
+  version "0.99.623"
+  sha256 "a84a40b7ce2452931afc0cbdd5c44ee00f6a670e07b44aee966c595e3f573650"
   license "LGPL-3.0-or-later"
   head "https://github.com/osakka/hibr.git", branch: "main"
 
